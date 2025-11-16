@@ -1,0 +1,144 @@
+.container {
+  margin: auto;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  font-family: Arial;
+  font-size: calc(3px + 2vmin);
+}
+
+.createForm {
+  border: solid, green;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+}
+
+h1 {
+  margin: 0 auto;
+}
+
+.instructions {
+  padding: 1em;
+}
+.dataTable {
+  table-layout: auto;
+  width: 90%;
+  margin: 0 auto;
+  font-family: sans-serif;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.dataTable thead tr {
+  background-color: #009879;
+  color: #ffffff;
+  text-align: left;
+  font-weight: bold;
+}
+
+.dataTable th,
+.dataTable td {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  padding: 12px 15px;
+}
+
+.dataTable tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+.dataTable tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3;
+}
+
+.dataTable tbody tr:last-of-type {
+  border-bottom: 2px solid #009879;
+}
+
+.dataTable tbody tr.active-row {
+  font-weight: bold;
+  color: #009879;
+}
+
+button {
+  width: 100%;
+  font-size: calc(3px + 2vmin);
+  border-radius: 5px;
+  border: none;
+  color: white;
+  padding: 10px 10px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.caution {
+  background-color: red;
+}
+
+.cta {
+  background-color: green;
+}
+
+.cta:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.messages { 
+  height: 300px;
+  width: 100%;
+  /* overflow: scroll; 
+  display: flex;
+  flex-direction: column; */
+}
+
+.servermessage {
+  border-radius: 5px;
+  margin: 15px 30%;
+  text-align: center;
+  background-color: grey;
+}
+
+.currentusermessage {
+  border-radius: 5px;
+  margin: 15px 1px 1px 50%;
+  text-align: right;
+  background-color: palegreen;
+}
+
+.otherusermessage {
+  border-radius: 5px;
+  margin: 15px 50% 1px 1px;
+  text-align: left;
+  background-color: cornsilk;
+}
+
+
+input {
+  font-size: calc(3px + 2vmin);
+  width: 100%;
+}
+
+.custom-select {
+  font-size: calc(3px + 2vmin);
+}
+
+.react-datepicker-wrapper {
+  width: 70%;
+  display: block;
+}
+
+.custom-select select {
+  appearance: none;
+  width: 100%;
+  padding: 0.675em 6em 0.675em 1em;
+  background-color: #ffffff;
+  border: 1px solid #caced1;
+  border-radius: 0.25rem;
+  color: #000;
+  cursor: pointer;
+}
